@@ -1,0 +1,11 @@
+.venv/
+venv/
+.env
+.streamlit/secrets.toml
+__pycache__/
+*.py[cod]
+.pytest_cache/
+data/*
+!data/README.md
+Dataset.zip
+.DS_Store

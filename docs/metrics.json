@@ -1,0 +1,94 @@
+{
+  "dataset_sha256": "ceb2041d6fa15d355db22b33c4afe6f3bdbb07ba46aae7688430de618a126110",
+  "seed": 42,
+  "data_audit": {
+    "parsed_rows": 149522,
+    "excluded_rows": 34,
+    "invalid_label_rows": 34,
+    "missing_or_empty_text_rows": 15,
+    "extra_column_content_rows": 8,
+    "encoding": "cp1250"
+  },
+  "split": "80/20 GroupShuffleSplit; casefolded whitespace-normalized comments stay in one partition",
+  "rows": 149488,
+  "unique_text_groups": 149246,
+  "training_rows": 119580,
+  "holdout_rows": 29908,
+  "group_overlap": 0,
+  "features": "word TF-IDF, 40,000 maximum features, unigrams/bigrams, min_df=2, sublinear TF, no stop-word removal",
+  "classifier": "OneVsRestClassifier(LinearSVC(C=1, random_state=42))",
+  "metrics": {
+    "subset_accuracy": 0.9195867326467835,
+    "micro_f1": 0.7192177900839318,
+    "macro_f1": 0.5569529060342565,
+    "hamming_loss": 0.01808323302572333
+  },
+  "all_negative_baseline": {
+    "subset_accuracy": 0.8975190584459007,
+    "micro_f1": 0.0,
+    "macro_f1": 0.0
+  },
+  "per_label": {
+    "toxic": {
+      "precision": 0.8725274725274725,
+      "recall": 0.6859018659295093,
+      "f1-score": 0.7680402398916618,
+      "support": 2894.0
+    },
+    "severe_toxic": {
+      "precision": 0.573170731707317,
+      "recall": 0.3042071197411003,
+      "f1-score": 0.3974630021141649,
+      "support": 309.0
+    },
+    "obscene": {
+      "precision": 0.8790771678599841,
+      "recall": 0.7002534854245881,
+      "f1-score": 0.7795414462081128,
+      "support": 1578.0
+    },
+    "threat": {
+      "precision": 0.72,
+      "recall": 0.20689655172413793,
+      "f1-score": 0.32142857142857145,
+      "support": 87.0
+    },
+    "insult": {
+      "precision": 0.7809439002671416,
+      "recall": 0.6027491408934708,
+      "f1-score": 0.6803723816912335,
+      "support": 1455.0
+    },
+    "identity_hate": {
+      "precision": 0.6695652173913044,
+      "recall": 0.28,
+      "f1-score": 0.39487179487179486,
+      "support": 275.0
+    },
+    "micro avg": {
+      "precision": 0.8380721919741884,
+      "recall": 0.629887844801455,
+      "f1-score": 0.7192177900839318,
+      "support": 6598.0
+    },
+    "macro avg": {
+      "precision": 0.7492140816255367,
+      "recall": 0.4633346939521344,
+      "f1-score": 0.5569529060342565,
+      "support": 6598.0
+    },
+    "weighted avg": {
+      "precision": 0.8294076753783604,
+      "recall": 0.629887844801455,
+      "f1-score": 0.7126609228070508,
+      "support": 6598.0
+    },
+    "samples avg": {
+      "precision": 0.06195276626097811,
+      "recall": 0.05651275021176051,
+      "f1-score": 0.05665899233840922,
+      "support": 6598.0
+    }
+  },
+  "scope": "Text-only held-out evaluation. No OCR end-to-end or grammar-correction accuracy is measured."
+}

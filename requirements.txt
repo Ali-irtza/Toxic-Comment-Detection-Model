@@ -1,0 +1,7 @@
+streamlit>=1.50,<2
+scikit-learn==1.8.0
+numpy>=1.26,<3
+pandas>=2.2,<3
+joblib>=1.4,<2
+Pillow>=10.4,<13
+pytesseract>=0.3.13,<0.4

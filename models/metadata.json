@@ -1,0 +1,17 @@
+{
+  "model_type": "TF-IDF + one-vs-rest linear SVM",
+  "labels": [
+    "toxic",
+    "severe_toxic",
+    "obscene",
+    "threat",
+    "insult",
+    "identity_hate"
+  ],
+  "sklearn_version": "1.8.0",
+  "artifact_sha256": "145eb02e86515b1d797b3b91f79a020be4ed0bdda42558b24dfd3be7c77a787f",
+  "dataset_sha256": "ceb2041d6fa15d355db22b33c4afe6f3bdbb07ba46aae7688430de618a126110",
+  "training_rows": 119580,
+  "created_utc": "2026-12-25T19:53:22.272746+00:00",
+  "decision_threshold": 0.0
+}
