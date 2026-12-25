@@ -53,8 +53,11 @@ with text_tab:
 with image_tab:
     st.write('Upload a clear screenshot, extract the text, then review it before analyzing.')
     upload = st.file_uploader('PNG or JPEG · up to 8 MB and 12 million pixels', type=['png', 'jpg', 'jpeg'])
-    if upload is not None:
-        content = upload.getvalue()
+    if st.button('Try sample image'):
+        st.session_state.use_sample_image = True
+    content = upload.getvalue() if upload is not None else (
+        (ROOT / 'samples/clear-comment.png').read_bytes() if st.session_state.get('use_sample_image') else None)
+    if content is not None:
         digest = hashlib.sha256(content).hexdigest()
         if st.session_state.get('image_digest') != digest:
             st.session_state.image_digest = digest

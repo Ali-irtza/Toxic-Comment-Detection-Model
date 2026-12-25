@@ -21,3 +21,16 @@ def test_blank_submission_is_not_classified_as_harmless():
     app.button[0].click().run()
     assert not app.exception
     assert any('readable English' in item.value for item in app.warning)
+
+
+def test_sample_image_can_be_extracted_reviewed_and_classified():
+    app = AppTest.from_file(APP, default_timeout=30).run()
+    next(button for button in app.button if button.label == 'Try sample image').click().run()
+    assert not app.exception
+    next(button for button in app.button if button.label == 'Extract text').click().run()
+    assert not app.exception
+    assert 'helpful comment' in app.text_area(key='review_text').value.casefold()
+    app.text_area(key='review_text').set_value('You are an idiot. This is stupid.')
+    next(button for button in app.button if button.label == 'Analyze reviewed text').click().run()
+    assert not app.exception
+    assert any('Flagged categories' in item.value for item in app.markdown)
