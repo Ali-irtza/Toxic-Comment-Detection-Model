@@ -51,7 +51,7 @@ Automatic transformer grammar correction was removed from the inference path bec
 
 ## Validation and limitations
 
-Automated tests load the real trained artifact, exercise text submission in Streamlit, check duplicate-group separation and malformed-row exclusions, validate bad images and run Tesseract on an original clear printed-text fixture. This is not a real-world OCR benchmark.
+Automated tests load the real trained artifact, exercise text submission in Streamlit, check duplicate-group separation and malformed-row exclusions, validate bad images and run Tesseract on an original clear printed-text fixture. This is not a real-world OCR benchmark. [Live deployment checks](LIVE_CHECKS.md) record the verified text and sample-image workflows.
 
 Wikipedia talk-page data may not represent modern social media. Identity mentions, quoted abuse, sarcasm, reclaimed language, dialects, misspellings and non-English text can produce biased or incorrect predictions. No subgroup fairness study, probability calibration or external-domain evaluation has been performed.
 

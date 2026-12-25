@@ -2,7 +2,7 @@
 
 **Paste an English comment or upload an image, review the text, and inspect six predicted toxicity categories.**
 
-[Model card and results](docs/MODEL_CARD.md) · [Dataset provenance](data/README.md)
+[Live demo](https://ali-irtza-toxic-comment-detector.streamlit.app/) · [Model card and results](docs/MODEL_CARD.md) · [Dataset provenance](data/README.md)
 
 ![Tests](https://github.com/Ali-irtza/Toxic-Comment-Detection-Model/actions/workflows/ci.yml/badge.svg)
 
@@ -30,7 +30,7 @@ python -m pip install -r requirements.txt
 streamlit run app.py
 ```
 
-Text analysis works without Tesseract; image extraction requires it. Try [the original sample image](samples/clear-comment.png) for a clear-text OCR check. The bundled joblib artifact is trusted project output; never load model files uploaded by users.
+Text analysis works without Tesseract; image extraction requires it. Use **Try sample image** in the image tab or upload [the original sample image](samples/clear-comment.png) for a clear-text OCR check. The bundled joblib artifact is trusted project output; never load model files uploaded by users.
 
 ## Results
 
